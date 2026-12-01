@@ -1003,7 +1003,7 @@ struct HfDataCreatorCharmHadPiReduced {
                       auto particleLcStar = particlesMc.rawIteratorAt(indexLcStar);
                       int const indexLbOfLcStar = RecoDecay::getMother(particlesMc, particleLcStar, Pdg::kLambdaB0, true, nullptr, 1);
                       if (indexLbOfLcStar == index0Mother && signLcStar == signLb) {
-                        flag = signLb * BIT(lcStarDecayTypes[iHypo]); // signed, as for the signal flag
+                        flag = signLb * BIT(lcStarDecayTypes[iHypo]);            // signed, as for the signal flag
                         pdgCodeCharmMother = std::abs(particleLcStar.pdgCode()); // 14122 or 4124
                         break;
                       }
