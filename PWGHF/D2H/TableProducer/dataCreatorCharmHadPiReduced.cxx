@@ -1024,7 +1024,6 @@ struct HfDataCreatorCharmHadPiReduced {
                         }
                       }
                     }
-
                   }
                 }
                 break; // Early exit: found a valid decay chain with common b-hadron mother
